@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>P.O.V.</h1>
+    <P>Pelaez. Orense. Villaluz.</P>
+    <p>Computer Science Students | Developers</p>
+</header>
+
+<!-- NAV -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#team">Team</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <h2>Welcome To Our Portfolio</h2>
+    <p>We are a group of 3 2nd Year Students building web and software projects together.</p>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+<h2>Meet Our Team</h2>
+
+<div class="team-container">
+
+    <div class="team-card" onclick="openModal('member1')">
+        <img src="https://as-prod.asyncgw.teams.microsoft.com/v1/e007ba5d-ad2f-453a-931e-387ea70f489f/objects/0-ea-d4-e40b1e4e6dc6c0006ac7f6da2f524f2b/views/imgpsh_fullsize">
+        <h3>Charles Angelo Villaluz</h3>
+        <p>Student</p>
+    </div>
+
+    <div class="team-card" onclick="openModal('member2')">
+        <img src="Nicko.jpg">
+        <h3>Nicko Pelaez</h3>
+        <p>Student</p>
+    </div>
+
+    <div class="team-card" onclick="openModal('member3')">
+        <img src="https://as-prod.asyncgw.teams.microsoft.com/v1/objects/0-ea-d11-1bbefb396f2da798341335662995a1b3/views/imgpsh_fullsize">
+        <h3>Aedrief Orense</h3>
+        <p>Student</p>
+    </div>
+
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Team Overall Skills</h2>
+
+<div class="skill">
+    <p>HTML</p>
+    <div class="bar"><div style="width: 60%"></div></div>
+</div>
+
+<div class="skill">
+    <p>CSS</p>
+    <div class="bar"><div style="width: 55%"></div></div>
+</div>
+
+<div class="skill">
+    <p>JavaScript</p>
+    <div class="bar"><div style="width: 20%"></div></div>
+</div>
+
+<div class="skill">
+    <p>Python</p>
+    <div class="bar"><div style="width: 20%"></div></div>
+</div>
+
+<div class="skill">
+    <p>MySQL</p>
+    <div class="bar"><div style="width: 30%"></div></div>
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="projects-container">
+
+    <div class="card">
+        <img src="Car.jpg" class="projcard-img">
+        <h3>Car Rental System</h3>
+        <p>Web-based system for renting vehicles.</p>
+
+        <a href="https://your-link-here.com" target="_blank" class="project-btn">
+            View Project
+        </a>
+    </div>
+
+    <div class="card">
+        <img src="https://nationalueduph-my.sharepoint.com/personal/villaluzcb_students_nu-lipa_edu_ph/Documents/Microsoft%20Teams%20Chat%20Files/shared%20image%20(1).jpg" class="projcard-img">
+        <h3>Charlie the Knight</h3>
+        <p>A Project Game for our School.</p>
+
+        <a href="https://as-prod.asyncgw.teams.microsoft.com/v1/e007ba5d-ad2f-453a-931e-387ea70f489f/objects/0-ea-d2-ab49d52f7c381abe75e48daa2f58b5d5/views/imgpsh_fullsize" target="_blank" class="project-btn">
+            View Project
+        </a>
+    </div>
+
+    <div class="card">
+        <img src="PEV.jpg" class="projcard-img">
+        <h3>PEV Airlines</h3>
+        <p>A Java-based airline booking system using NetBeans.</p>
+
+        <a href="https://your-link-here.com" target="_blank" class="project-btn">
+            View Project
+        </a>
+    </div>
+
+<div class="card">
+    <img src="Port.jpg" class="projcard-img">
+    <h3>PORTFOLIO</h3>
+    <p>A Portfolio of us three.</p>
+
+    <a href="https://charlesangelovillaluz.github.io/Updated-Portfolio2/" target="_blank" class="project-btn">
+        View Project
+    </a>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+
+<div class="contact-container">
+
+    <div class="contact-form">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <!-- ETO  UNG MGA TEXT  SA CONTACT -->
+        <textarea placeholder="Your Message"></textarea>
+        <button>Send Message</button>
+    </div>
+
+    <div class="contact-info">
+        <p><b>Email:</b> Pogi@email.com</p>
+        <p><b>Location:</b> Philippines</p>
+    </div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Team Portfolio</p>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h2 id="modal-name"></h2>
+        <p id="modal-role"></p>
+
+        <h3>Skills</h3>
+
+        <div class="skill">
+            <p>HTML</p>
+            <div class="bar"><div id="html-bar"></div></div>
+        </div>
+
+        <div class="skill">
+            <p>CSS</p>
+            <div class="bar"><div id="css-bar"></div></div>
+        </div>
+
+        <div class="skill">
+            <p>JavaScript</p>
+            <div class="bar"><div id="js-bar"></div></div>
+        </div>
+
+        <h3>Facebook</h3>
+        <a id="modal-fb" href="#" target="_blank">Visit Profile</a>
+    </div>
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+function openModal(member) {
+
+    const data = {
+        member1: {
+            name: "Charles Angelo Villaluz",
+            role: "Student",
+            html: "70%",
+            css: "60%",
+            js: "30%",
+            fb: "https://www.facebook.com/share/14ZDMqUdDDJ/"
+        },
+        member2: {
+            name: "Nicko Pelaez",
+            role: "Student",
+            html: "60%",
+            css: "50%",
+            js: "30%",
+            fb: "https://www.facebook.com/share/18ZCvQ6dbo/"
+        },
+        member3: {
+            name: "Aedrief Orense",
+            role: "Student",
+            html: "60%",
+            css: "60%",
+            js: "30%",
+            fb: "https://www.facebook.com/share/1Gr9YKMcyG/"
+        },
+        
+    };
+
+    document.getElementById("modal-name").innerText = data[member].name;
+    document.getElementById("modal-role").innerText = data[member].role;
+    document.getElementById("modal-fb").href = data[member].fb;
+
+    document.getElementById("html-bar").style.width = data[member].html;
+    document.getElementById("css-bar").style.width = data[member].css;
+    document.getElementById("js-bar").style.width = data[member].js;
+
+    document.getElementById("modal").style.display = "flex";
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
